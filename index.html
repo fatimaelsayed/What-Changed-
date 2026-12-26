@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Changed?</title>
+  <link rel="icon" href="data:,">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <div id="preloader" role="status">
+    <div class="radar"></div>
+    <p>Charting the decade</p>
+  </div>
+  <canvas id="globe"></canvas>
+  <div class="grain"></div>
+
+  <div class="title">
+    <h1>What Changed?</h1>
+    <p>2015 to 2026, country by country</p>
+    <p id="status">Click a country to see its changes</p>
+  </div>
+
+  <button id="journalToggle" class="toggle">
+    Field Journal <b id="count">0</b>
+  </button>
+
+  <div id="chips"></div>
+
+  <div id="dossier" class="panel">
+    <button class="close" data-close="dossier">Close</button>
+
+    <div class="head">
+      <img id="flag" src="data:," alt="Country flag">
+      <div>
+        <h2 id="name"></h2>
+        <p id="meta"></p>
+      </div>
+    </div>
+
+    <p id="badge" class="badge"></p>
+    <div id="chart" class="chart"></div>
+    <button id="save" class="primary" disabled>Save to journal</button>
+
+    <p id="blurb"></p>
+    <a id="source" href="#" target="_blank">Read more on Wikipedia</a>
+  </div>
+
+  <div id="journal" class="panel">
+    <button class="close" data-close="journal">Close</button>
+    <h2>Field Journal</h2>
+    <div id="entries"></div>
+    <button id="clear">Clear journal</button>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
